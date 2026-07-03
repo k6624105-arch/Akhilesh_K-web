@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akhilesh K | Retro Portfolio</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Retro Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      font-family:'Press Start 2P', cursive;
+      background:#080016;
+      overflow-x:hidden;
+      color:#00ffe5;
+    }
+
+    /* Neon Grid */
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:
+      linear-gradient(rgba(0,255,255,.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,255,255,.08) 1px, transparent 1px);
+      background-size:40px 40px;
+      z-index:-2;
+    }
+
+    /* Scanlines */
+    body::after{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:repeating-linear-gradient(
+      transparent 0px,
+      rgba(255,255,255,.03) 2px,
+      transparent 4px);
+      pointer-events:none;
+      z-index:99;
+    }
+
+    .card{
+      background:rgba(0,0,0,.65);
+      border:3px solid #00ffe5;
+      box-shadow:0 0 20px cyan,inset 0 0 15px magenta;
+    }
+
+    .glow{
+      text-shadow:
+      0 0 5px cyan,
+      0 0 10px cyan,
+      0 0 20px cyan;
+    }
+
+    .skill{
+      transition:.3s;
+    }
+
+    .skill:hover{
+      transform:scale(1.08);
+      box-shadow:0 0 15px cyan;
+    }
+
+    .cursor{
+      animation:blink 1s infinite;
+    }
+
+    @keyframes blink{
+      50%{opacity:0;}
+    }
+
+    .marquee{
+      white-space:nowrap;
+      overflow:hidden;
+    }
+
+    .marquee span{
+      display:inline-block;
+      padding-left:100%;
+      animation:scroll 12s linear infinite;
+    }
+
+    @keyframes scroll{
+      100%{
+        transform:translateX(-100%);
+      }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex items-center justify-center p-6">
+
+<div class="max-w-4xl w-full">
+
+  <!-- Retro Welcome -->
+  <div class="card rounded-xl p-4 mb-6">
+    <div class="marquee text-yellow-300 text-xs">
+      <span>★ Welcome to Akhilesh K's Retro Portfolio ★ Best Viewed With Modern Browsers ★</span>
+    </div>
+  </div>
+
+  <!-- Main Card -->
+  <div class="card rounded-2xl p-8">
+
+    <h1 class="text-center text-pink-400 text-2xl md:text-3xl glow mb-10">
+      AKHILESH K
+    </h1>
+
+    <div class="space-y-8 text-xs md:text-sm">
+
+      <div>
+        <span class="text-yellow-300">> NAME</span>
+        <p class="text-white mt-2">Akhilesh K</p>
+      </div>
+
+      <div>
+        <span class="text-yellow-300">> COLLEGE</span>
+        <p class="text-white mt-2">
+          CMS College Of Science And Commerce
+        </p>
+      </div>
+
+      <div>
+        <span class="text-yellow-300">> DEGREE</span>
+        <p class="text-white mt-2">
+          Bachelor of Computer Applications (BCA)
+        </p>
+      </div>
+
+      <div>
+        <span class="text-yellow-300">> SKILLS I KNOW</span>
+
+        <div class="flex flex-wrap gap-4 mt-5">
+
+          <span class="skill bg-cyan-500 text-black px-4 py-2 rounded-lg">
+            Malayalam Typing
+          </span>
+
+          <span class="skill bg-orange-500 text-white px-4 py-2 rounded-lg">
+            HTML
+          </span>
+
+          <span class="skill bg-blue-500 text-white px-4 py-2 rounded-lg">
+            CSS
+          </span>
+
+          <span class="skill bg-yellow-400 text-black px-4 py-2 rounded-lg">
+            JavaScript
+          </span>
+
+        </div>
+      </div>
+
+      <div>
+        <span class="text-yellow-300">> HOBBIES</span>
+
+        <ul class="mt-5 text-white space-y-3">
+          <li>🎮 Playing Games</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="mt-12 border-t border-cyan-500 pt-6 text-center">
+
+      <p class="text-lime-400 cursor text-xs">
+        ► SYSTEM STATUS : ONLINE ◄
+      </p>
+
+      <p class="text-gray-400 text-[10px] mt-6">
+        © 2026 Akhilesh K • Built with HTML & Tailwind CSS
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
